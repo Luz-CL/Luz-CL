@@ -37,8 +37,6 @@ Mis proyectos de análisis, con el proceso y los hallazgos de cada uno:
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) 
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### ✍️ Random Dev Quote
+### ✍️ Citas aleatorias de un desarrollador 
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Luz-CL&limit=5&theme=dark&combine_all_yearly_contributions=true)
