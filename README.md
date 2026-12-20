@@ -15,4 +15,4 @@ Mis proyectos de análisis, con el proceso y los hallazgos de cada uno:
 [Ver repositorio](enlace)
 
 ### 📫 Contacto
-[LinkedIn](www.linkedin.com/in/luzcahuana) · lmcl192006@gmail.com
+[LinkedIn](https://www.linkedin.com/in/luzcahuana/) · lmcl192006@gmail.com
