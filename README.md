@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hola, soy Luz! 👋
 
-<!--
-**Luz-CL/Luz-CL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 Estudiante de Ingeniería de Sistemas en la UPC (quinto superior)<br/>
+📊 Me interesa el análisis de datos: convertir datos en información útil para decidir<br/>
+🛠️ Trabajo con Python, SQL y Power Platform<br/>
+💡 Me gusta mejorar procesos con tecnología<br/>
+🌱 Actualmente aprendiendo sobre visualización de datos y análisis con Python<br/>
 
-Here are some ideas to get you started:
+### 📁 Portafolio de análisis de datos
+Mis proyectos de análisis, con el proceso y los hallazgos de cada uno:
+👉 [Ver mi portafolio](ENLACE-DEL-PORTAFOLIO)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyecto destacado
+**InvertU**: app de finanzas personales para universitarios.
+[Ver repositorio](enlace)
+
+### 📫 Contacto
+[LinkedIn](www.linkedin.com/in/luzcahuana) · lmcl192006@gmail.com
