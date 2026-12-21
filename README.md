@@ -12,7 +12,10 @@ Mis proyectos de análisis, con el proceso y los hallazgos de cada uno:
 
 ### 🚀 Proyecto destacado
 **InvertU**: app de finanzas personales para universitarios.
-[Ver desplegado en Vercel](https://invertu-frontend.vercel.app)
+[![Demo en vivo](https://img.shields.io/badge/Demo-en%20vivo-13985c?style=for-the-badge)](https://invertu-frontend.vercel.app)
+![Angular](https://img.shields.io/badge/Angular-22-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-Java%2021-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### 📫 Contacto
 [LinkedIn](https://www.linkedin.com/in/luzcahuana/) · lmcl192006@gmail.com
