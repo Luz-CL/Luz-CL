@@ -11,7 +11,7 @@ Mis proyectos de análisis, con el proceso y los hallazgos de cada uno:
 👉 [Ver mi portafolio](ENLACE-DEL-PORTAFOLIO)
 
 ### 🚀 Proyecto destacado
-**InvertU**: app de finanzas personales para universitarios.
+**InvertU**: app de finanzas personales para universitarios. <br/>
 [![Demo en vivo](https://img.shields.io/badge/Demo-en%20vivo-13985c?style=for-the-badge)](https://invertu-frontend.vercel.app)
 ![Angular](https://img.shields.io/badge/Angular-22-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-Java%2021-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
