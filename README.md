@@ -12,7 +12,7 @@ Mis proyectos de análisis, con el proceso y los hallazgos de cada uno:
 
 ### 🚀 Proyecto destacado
 **InvertU**: app de finanzas personales para universitarios.
-[Ver repositorio](enlace)
+[Ver desplegado en Vercel](https://invertu-frontend.vercel.app)
 
 ### 📫 Contacto
 [LinkedIn](https://www.linkedin.com/in/luzcahuana/) · lmcl192006@gmail.com
